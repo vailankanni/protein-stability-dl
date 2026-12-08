@@ -37,7 +37,7 @@ python scripts/make_splits.py       # -> data/processed/{train,val,test}.csv
 
 | Model | Spearman ρ | Pearson r | RMSE (kcal/mol) | Params | Notes |
 |-------|-----------:|----------:|----------------:|-------:|-------|
-| Predict train mean | – | – | – | 0 | sanity floor |
+| Predict train mean | – | – | – | 0 | |
 | One-hot MLP | – | – | – | – | |
 | CNN | – | – | – | – | |
 | Tiny transformer | – | – | – | – | |
