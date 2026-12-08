@@ -27,11 +27,11 @@ python scripts/make_splits.py       # -> data/processed/{train,val,test}.csv
 
 | Step | Model | What it teaches | Status |
 |------|-------|-----------------|--------|
-| 1 | One-hot MLP | `Dataset`/`DataLoader`, `nn.Module`, training loop, evaluation | 🚧 in progress ([STEP1.md](STEP1.md)) |
-| 2 | 1D CNN over a sequence window | Convolutions, padding, local context | ⏳ |
-| 3 | Tiny transformer encoder | Embeddings, self-attention, positional encodings, masking | ⏳ |
-| 4 | ESM-2 fine-tune | Pretrained protein language models, freezing / LoRA, mixed precision | ⏳ |
-| 5 | Uncertainty: deep ensembles & MC dropout vs. GP on ESM embeddings | Calibration, NLL, coverage, when GPs win | ⏳ |
+| 1 | One-hot MLP | `Dataset`/`DataLoader`, `nn.Module`, training loop, evaluation | in progress ([STEP1.md](STEP1.md)) |
+| 2 | 1D CNN over a sequence window | Convolutions, padding, local context |  |
+| 3 | Tiny transformer encoder | Embeddings, self-attention, positional encodings, masking | |
+| 4 | ESM-2 fine-tune | Pretrained protein language models, freezing / LoRA, mixed precision | |
+| 5 | Uncertainty: deep ensembles & MC dropout vs. GP on ESM embeddings | Calibration, NLL, coverage, when GPs win |⏳ |
 
 ## Results (protein-held-out test set)
 
