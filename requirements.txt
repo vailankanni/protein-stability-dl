@@ -1,0 +1,7 @@
+torch>=2.2
+numpy
+pandas
+scipy
+scikit-learn
+tqdm
+pytest
